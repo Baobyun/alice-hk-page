@@ -1,0 +1,51 @@
+/* Updated styles for a cohesive purple theme */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e5f5; /* Light purple background */
+    color: #4b0082; /* Indigo text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+img {
+    object-fit: cover;
+}
+header {
+    background-color: #9370db; /* Medium purple */
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+}
+footer {
+    background-color: #6a5acd; /* Slate blue */
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+}
+main {
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1rem;
+    background: #e6e6fa; /* Lavender */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    font-family: "KaiTi", serif; /* Chinese font for headings */
+}
+p, li {
+    font-family: "KaiTi", serif; /* Chinese font for content */
+}
+.en {
+    font-family: "Gothic A1", sans-serif; /* Gothic font for English */
+}
+a {
+    color: #8a2be2; /* Blue violet links */
+}
+a:hover {
+    color: #4b0082; /* Indigo on hover */
+}
